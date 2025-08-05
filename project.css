@@ -1,0 +1,120 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.inlogo{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    animation-name: logo1;
+    animation-duration:5s;
+    animation-iteration-count: infinite;
+}
+@keyframes logo1{
+    0%{
+       transform: rotate(360deg);
+    }
+}
+.topbar{
+    display: block;
+    background-color: black;
+    overflow: hidden;
+    color: white;
+    text-decoration: none;
+}
+.logo,.topic{float: left;}
+
+.logo{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.topic{
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    color: white;
+    margin-left: 300px; 
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.nav ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+  
+}
+.top:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top1:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top2:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top3:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top4:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top5:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}
+
+.nav li{
+    float: left;
+    margin-left:30px;
+    padding-left: 35px;
+    padding-top: 35px;
+    height: 60px;
+}
+.historyimage{
+     background-color: black;
+}
+.histimg{
+    width: 100%;
+    animation-name: hist1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out 1s;
+}
+@keyframes hist1{
+    50%{
+        scale: 98%;
+    }
+    100%{
+        scale: 100%;
+    }
+    40%{
+        scale: 100%;
+    }
+}
+h3{
+    text-align: center;
+    font-weight: bold;
+    font-size: xx-large;
+}
+.content{
+    margin-bottom: 60px;
+    margin-top: 20px;
+}
+p{
+    margin-left:200px;
+    margin-right:200px;
+    font-size:larger;
+    text-align: justify;
+}
+.bottom{
+    height: 80px;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 0%;
+}

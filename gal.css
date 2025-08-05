@@ -1,0 +1,137 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.inlogo{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    animation-name: logo1;
+    animation-duration:5s;
+    animation-iteration-count: infinite;
+}
+@keyframes logo1{
+    0%{
+       transform: rotate(360deg);
+    }
+}
+.topbar{
+    display: block;
+    background-color: black;
+    overflow: hidden;
+    color: white;
+    text-decoration: none;
+}
+.logo,.topic{float: left;}
+
+.logo{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.topic{
+    font-size: x-large;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    color: white;
+    margin-left: 300px; 
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.nav ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+  
+}
+.top:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top1:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top2:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top3:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top4:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}.top5:hover{
+    background-color: rgba(83, 82, 82, 0.763);
+    font-size: xx-large;
+}
+.nav li{
+    float: left;
+    margin-left:30px;
+    padding-left: 35px;
+    padding-top: 35px;
+    height: 60px;
+}
+.galaxyimg{
+    width: 100%;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+}
+.content{
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    text-align: justify;
+    font-size: larger;
+}
+.para{
+    padding-left: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bottom{
+    height: 80px;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 0%;
+}
